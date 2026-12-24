@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://golden-marshmallow-68de7a.netlify.app/sitemap.xml
